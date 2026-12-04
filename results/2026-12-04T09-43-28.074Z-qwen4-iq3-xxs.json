@@ -1,0 +1,259 @@
+{
+  "schema": "pi-durable-local-model-eval/v1",
+  "task": "file-tools-v5",
+  "timestamp": "2026-12-04T09:40:06.348Z",
+  "prompt_sha256": "dccff589d68c6c7f9774a72e3fc8ba3aed34a125872d8170de050aca2d90737d",
+  "archive_bytes": 74534,
+  "model": "qwen4-iq3-xxs",
+  "endpoint_kind": "loopback",
+  "machine": {
+    "os": "linux",
+    "cpu": "AMD Ryzen AI 9 HX 470 w/ Radeon 890M",
+    "ram_bytes": 33259372544
+  },
+  "settings": {
+    "context_window": 262144,
+    "max_tokens": 2048,
+    "seed": 42,
+    "temperature": 0,
+    "server": "72a780e6; 256K; all Vulkan layers; q8_0 K/V; b512 ub128; PLE mmap lazy; cache-ram 0; checkpoints 4",
+    "quantization": "UD-IQ3_XXS",
+    "cache_state_before_first": "server warm; new archive prefix"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "requests": [
+        {
+          "ttft_ms": 163188.916278,
+          "duration_ms": 168127.842048,
+          "output_tokens": 72,
+          "tps": 14.57806886617775,
+          "stop_reason": "toolUse",
+          "input_tokens": 31899,
+          "cache_read_tokens": 540
+        },
+        {
+          "ttft_ms": 856.721841999999,
+          "duration_ms": 2141.59992399998,
+          "output_tokens": 26,
+          "tps": 20.235382924058925,
+          "stop_reason": "toolUse",
+          "input_tokens": 17,
+          "cache_read_tokens": 32510
+        },
+        {
+          "ttft_ms": 979.351135999983,
+          "duration_ms": 6101.144360000006,
+          "output_tokens": 86,
+          "tps": 16.790994137954605,
+          "stop_reason": "toolUse",
+          "input_tokens": 27,
+          "cache_read_tokens": 32552
+        },
+        {
+          "ttft_ms": 673.9134439999762,
+          "duration_ms": 1904.1120819999778,
+          "output_tokens": 26,
+          "tps": 21.134798232478587,
+          "stop_reason": "toolUse",
+          "input_tokens": 16,
+          "cache_read_tokens": 32664
+        },
+        {
+          "ttft_ms": 486.98924700001953,
+          "duration_ms": 4148.26703800002,
+          "output_tokens": 56,
+          "tps": 15.295206536269074,
+          "stop_reason": "stop",
+          "input_tokens": 19,
+          "cache_read_tokens": 32705
+        }
+      ],
+      "tools": [
+        {
+          "name": "write",
+          "args": {
+            "path": "input.txt",
+            "content": "apple,3\npear,2\napple,4\npear,5"
+          },
+          "id": "GmZ7Yo1dN48xfvyUuSMZRSff4n0Zjf25"
+        },
+        {
+          "name": "read",
+          "args": {
+            "path": "input.txt"
+          },
+          "id": "7DbkjBUnjGgmao7u9XDYw0lpDUmrhGHV"
+        },
+        {
+          "name": "bash",
+          "args": {
+            "command": "tail -c1 input.txt | od -An -c | grep -q '\\\\n' || echo \"\" >> input.txt; awk -F, '{s[$1]+=$2} END {for (f in s) print f\",\"s[f]}' input.txt | sort > totals.txt"
+          },
+          "id": "7CVz2AeIru1Ocn9thtadLYNRH4I5C632"
+        },
+        {
+          "name": "read",
+          "args": {
+            "path": "totals.txt"
+          },
+          "id": "q4LNBLybHgsPbh0gE3S7001G1QO6HKpA"
+        }
+      ],
+      "tool_results": [
+        {
+          "id": "GmZ7Yo1dN48xfvyUuSMZRSff4n0Zjf25",
+          "name": "write",
+          "is_error": false
+        },
+        {
+          "id": "7DbkjBUnjGgmao7u9XDYw0lpDUmrhGHV",
+          "name": "read",
+          "is_error": false
+        },
+        {
+          "id": "7CVz2AeIru1Ocn9thtadLYNRH4I5C632",
+          "name": "bash",
+          "is_error": false
+        },
+        {
+          "id": "q4LNBLybHgsPbh0gE3S7001G1QO6HKpA",
+          "name": "read",
+          "is_error": false
+        }
+      ],
+      "status": "done",
+      "wall_ms": 182476.035763,
+      "reason": null,
+      "checks": {
+        "input": true,
+        "totals": true,
+        "write": true,
+        "read_input": true,
+        "bash": true,
+        "read_output": true,
+        "successful_tools": true,
+        "archive_recall": true
+      },
+      "pass": true
+    },
+    {
+      "run": 2,
+      "requests": [
+        {
+          "ttft_ms": 1057.1604070000176,
+          "duration_ms": 5742.967319999996,
+          "output_tokens": 72,
+          "tps": 15.365549912064917,
+          "stop_reason": "toolUse",
+          "input_tokens": 132,
+          "cache_read_tokens": 32307
+        },
+        {
+          "ttft_ms": 824.2340729999996,
+          "duration_ms": 2030.8649619999924,
+          "output_tokens": 26,
+          "tps": 21.547600212313274,
+          "stop_reason": "toolUse",
+          "input_tokens": 17,
+          "cache_read_tokens": 32510
+        },
+        {
+          "ttft_ms": 969.7973810000112,
+          "duration_ms": 5684.942661000008,
+          "output_tokens": 86,
+          "tps": 18.23909866887496,
+          "stop_reason": "toolUse",
+          "input_tokens": 27,
+          "cache_read_tokens": 32552
+        },
+        {
+          "ttft_ms": 681.3881740000215,
+          "duration_ms": 1874.4805090000154,
+          "output_tokens": 26,
+          "tps": 21.79211049914266,
+          "stop_reason": "toolUse",
+          "input_tokens": 16,
+          "cache_read_tokens": 32664
+        },
+        {
+          "ttft_ms": 471.8840189999901,
+          "duration_ms": 3859.2721929999825,
+          "output_tokens": 56,
+          "tps": 16.53191105460833,
+          "stop_reason": "stop",
+          "input_tokens": 19,
+          "cache_read_tokens": 32705
+        }
+      ],
+      "tools": [
+        {
+          "name": "write",
+          "args": {
+            "path": "input.txt",
+            "content": "apple,3\npear,2\napple,4\npear,5"
+          },
+          "id": "9yauabfXgY7aqJmCbL4XfWJJlUfvQAzA"
+        },
+        {
+          "name": "read",
+          "args": {
+            "path": "input.txt"
+          },
+          "id": "DCSSZappvlo0FvYr2IwRFPYFsPuvtuGZ"
+        },
+        {
+          "name": "bash",
+          "args": {
+            "command": "tail -c1 input.txt | od -An -c | grep -q '\\\\n' || echo \"\" >> input.txt; awk -F, '{s[$1]+=$2} END {for (f in s) print f\",\"s[f]}' input.txt | sort > totals.txt"
+          },
+          "id": "CoeBwf3EbEViSCZuOQbBVkLxcWoHdzQj"
+        },
+        {
+          "name": "read",
+          "args": {
+            "path": "totals.txt"
+          },
+          "id": "2T7F0MAT54mUvs60egyIXNSwaRp1GuLq"
+        }
+      ],
+      "tool_results": [
+        {
+          "id": "9yauabfXgY7aqJmCbL4XfWJJlUfvQAzA",
+          "name": "write",
+          "is_error": false
+        },
+        {
+          "id": "DCSSZappvlo0FvYr2IwRFPYFsPuvtuGZ",
+          "name": "read",
+          "is_error": false
+        },
+        {
+          "id": "CoeBwf3EbEViSCZuOQbBVkLxcWoHdzQj",
+          "name": "bash",
+          "is_error": false
+        },
+        {
+          "id": "2T7F0MAT54mUvs60egyIXNSwaRp1GuLq",
+          "name": "read",
+          "is_error": false
+        }
+      ],
+      "status": "done",
+      "wall_ms": 19230.556415999978,
+      "reason": null,
+      "checks": {
+        "input": true,
+        "totals": true,
+        "write": true,
+        "read_input": true,
+        "bash": true,
+        "read_output": true,
+        "successful_tools": true,
+        "archive_recall": true
+      },
+      "pass": true
+    }
+  ]
+}

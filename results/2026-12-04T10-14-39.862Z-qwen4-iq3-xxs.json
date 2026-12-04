@@ -1,0 +1,133 @@
+{
+  "schema": "pi-durable-local-model-eval/v1",
+  "task": "file-tools-v5",
+  "timestamp": "2026-12-04T09:43:28.185Z",
+  "prompt_sha256": "670696d3a63ed2f0257a46693bda4e7263ad9843fe4e74a246e3cd2fdb7a80d3",
+  "archive_bytes": 606587,
+  "model": "qwen4-iq3-xxs",
+  "endpoint_kind": "loopback",
+  "machine": {
+    "os": "linux",
+    "cpu": "AMD Ryzen AI 9 HX 470 w/ Radeon 890M",
+    "ram_bytes": 33259372544
+  },
+  "settings": {
+    "context_window": 262144,
+    "max_tokens": 2048,
+    "seed": 42,
+    "temperature": 0,
+    "server": "72a780e6; 256K; all Vulkan layers; q8_0 K/V; b512 ub128; PLE mmap lazy; cache-ram 0; checkpoints 4",
+    "quantization": "UD-IQ3_XXS",
+    "cache_state_before_first": "server warm; new near-capacity archive"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "requests": [
+        {
+          "ttft_ms": 1860387.467282,
+          "duration_ms": 1865188.988293,
+          "output_tokens": 71,
+          "tps": 14.786981008172768,
+          "stop_reason": "toolUse",
+          "input_tokens": 258158,
+          "cache_read_tokens": 540
+        },
+        {
+          "ttft_ms": null,
+          "duration_ms": 437.136635000119,
+          "output_tokens": 1,
+          "tps": null,
+          "stop_reason": "length",
+          "input_tokens": 17,
+          "cache_read_tokens": 258768
+        }
+      ],
+      "tools": [
+        {
+          "name": "write",
+          "args": {
+            "path": "input.txt",
+            "content": "apple,3\npear,2\napple,4\npear,5"
+          },
+          "id": "Zp6YQ55G6bH5bU6Wk7ZbQCIrgNk2EwYM"
+        }
+      ],
+      "tool_results": [
+        {
+          "id": "Zp6YQ55G6bH5bU6Wk7ZbQCIrgNk2EwYM",
+          "name": "write",
+          "is_error": false
+        }
+      ],
+      "status": "done",
+      "wall_ms": 1865648.474728,
+      "reason": null,
+      "checks": {
+        "input": false,
+        "totals": false,
+        "write": true,
+        "read_input": false,
+        "bash": false,
+        "read_output": false,
+        "successful_tools": false,
+        "archive_recall": false
+      },
+      "pass": false
+    },
+    {
+      "run": 2,
+      "requests": [
+        {
+          "ttft_ms": 1226.2031290000305,
+          "duration_ms": 5597.630273000104,
+          "output_tokens": 71,
+          "tps": 16.241835368902308,
+          "stop_reason": "toolUse",
+          "input_tokens": 132,
+          "cache_read_tokens": 258566
+        },
+        {
+          "ttft_ms": null,
+          "duration_ms": 408.9821819998324,
+          "output_tokens": 1,
+          "tps": null,
+          "stop_reason": "length",
+          "input_tokens": 17,
+          "cache_read_tokens": 258768
+        }
+      ],
+      "tools": [
+        {
+          "name": "write",
+          "args": {
+            "path": "input.txt",
+            "content": "apple,3\npear,2\napple,4\npear,5"
+          },
+          "id": "tGM8MAuyIyHvnWrTwPkdIZ9L9JCYyqvJ"
+        }
+      ],
+      "tool_results": [
+        {
+          "id": "tGM8MAuyIyHvnWrTwPkdIZ9L9JCYyqvJ",
+          "name": "write",
+          "is_error": false
+        }
+      ],
+      "status": "done",
+      "wall_ms": 6012.458725999808,
+      "reason": null,
+      "checks": {
+        "input": false,
+        "totals": false,
+        "write": true,
+        "read_input": false,
+        "bash": false,
+        "read_output": false,
+        "successful_tools": false,
+        "archive_recall": false
+      },
+      "pass": false
+    }
+  ]
+}

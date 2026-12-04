@@ -1,0 +1,1 @@
+{"name":"pi-durable-local-model-eval","version":"0.1.0","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"eval":"node src/eval.js","test":"node --test test/eval.test.js","test:duty":"node --test test/duty-restart.mjs"},"dependencies":{"@earendil-works/chord":"1.5.0","@earendil-works/pi-ai":"1.5.0","@earendil-works/pi-durable":"1.5.0"}}

@@ -1,0 +1,83 @@
+{
+  "schema": "pi-durable-local-model-eval/v1",
+  "task": "file-tools-v2",
+  "prompt_sha256": "7130603c8e8709a539463cb15389179b1ab02cb6ff0de6a8940b528291e9a75c",
+  "archive_bytes": 0,
+  "timestamp": "2026-12-04T09:32:51.237Z",
+  "model": "qwen4-iq3-xxs",
+  "endpoint_kind": "loopback",
+  "machine": {
+    "os": "linux",
+    "cpu": "AMD Ryzen AI 9 HX 470 w/ Radeon 890M",
+    "ram_bytes": 33259372544
+  },
+  "settings": {
+    "context_window": 262144,
+    "max_tokens": 2048,
+    "seed": 42,
+    "temperature": 0,
+    "server": "256K; 8 Vulkan layers; q8_0 K/V; ub32; PLE mmap lazy; cache-ram 0; checkpoints 4",
+    "quantization": "UD-IQ3_XXS",
+    "cache_state_before_first": "first request on this server; OS cache unknown"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "requests": [
+        {
+          "ttft_ms": null,
+          "duration_ms": 52952.86249,
+          "output_tokens": 0,
+          "tps": null,
+          "stop_reason": "error",
+          "input_tokens": 0,
+          "cache_read_tokens": 0
+        }
+      ],
+      "tools": [],
+      "tool_results": [],
+      "status": "unanswered",
+      "wall_ms": 52970.789951,
+      "reason": "model_error",
+      "checks": {
+        "input": false,
+        "totals": false,
+        "write": false,
+        "read_input": false,
+        "bash": false,
+        "read_output": false,
+        "successful_tools": false
+      },
+      "pass": false
+    },
+    {
+      "run": 2,
+      "requests": [
+        {
+          "ttft_ms": null,
+          "duration_ms": 23.99626300000091,
+          "output_tokens": 0,
+          "tps": null,
+          "stop_reason": "error",
+          "input_tokens": 0,
+          "cache_read_tokens": 0
+        }
+      ],
+      "tools": [],
+      "tool_results": [],
+      "status": "unanswered",
+      "wall_ms": 37.353479999997944,
+      "reason": "model_error",
+      "checks": {
+        "input": false,
+        "totals": false,
+        "write": false,
+        "read_input": false,
+        "bash": false,
+        "read_output": false,
+        "successful_tools": false
+      },
+      "pass": false
+    }
+  ]
+}

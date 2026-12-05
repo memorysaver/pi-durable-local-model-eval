@@ -1,0 +1,173 @@
+{
+  "schema": "pi-durable-file-tools-mtp-summary/v1",
+  "date": "2026-12-06",
+  "hardware": {
+    "system": "Beelink",
+    "gpu": "Radeon 890M",
+    "gpu_carveout_gib": 32,
+    "system_memory_installed_gib": 64
+  },
+  "configuration": {
+    "model": "Qwen4-35B-A3B",
+    "weight_quantization": "UD-IQ3_XXS",
+    "engram_quantization": "IQ4_NL",
+    "engram_loading": "lazy mmap",
+    "kv": "Q8_0",
+    "llama_cpp_commit": "72a780e6a6b5e64aee96379f67765760003d7948",
+    "pi_durable_version": "1.5.0",
+    "backend": "Vulkan",
+    "gpu_layers": "all",
+    "context_tokens": 262144,
+    "slot_count": 1,
+    "batch": 512,
+    "microbatch": 128,
+    "checkpoint_count": 4,
+    "host_prompt_cache_mib": 0,
+    "temperature": 0,
+    "seed": 42,
+    "max_output_tokens_per_turn": 2048,
+    "task": "file-tools-v5"
+  },
+  "arm_order": [
+    "off",
+    "depth_1"
+  ],
+  "arms": [
+    {
+      "mtp_depth": 0,
+      "workloads": [
+        {
+          "name": "64k",
+          "synthetic_prompt_sha256": "2b97bf16fc04c00db52c02ba77b52721f9229931a6db5874f4d275710edef1f6",
+          "rounds": [
+            {
+              "round": 1,
+              "strict_pass": true,
+              "checks": {
+                "input": true,
+                "totals": true,
+                "write": true,
+                "read_input": true,
+                "bash": true,
+                "read_output": true,
+                "successful_tools": true,
+                "archive_recall": true
+              },
+              "first_request_input_tokens": 65197,
+              "first_request_new_tokens": 65197,
+              "first_request_cached_tokens": 0,
+              "first_request_native_prefill_tps": 229.05,
+              "first_request_ttft_ms": 284751.966,
+              "first_successful_write_ms": 288100.946,
+              "task_wall_ms": 299623.75,
+              "native_decode_tps": 21.549,
+              "output_tokens": 292,
+              "model_requests": 5
+            },
+            {
+              "round": 2,
+              "strict_pass": true,
+              "checks": {
+                "input": true,
+                "totals": true,
+                "write": true,
+                "read_input": true,
+                "bash": true,
+                "read_output": true,
+                "successful_tools": true,
+                "archive_recall": true
+              },
+              "first_request_input_tokens": 65197,
+              "first_request_new_tokens": 132,
+              "first_request_cached_tokens": 65065,
+              "first_request_native_prefill_tps": 174.74,
+              "first_request_ttft_ms": 765.771,
+              "first_successful_write_ms": 4080.123,
+              "task_wall_ms": 15627.418,
+              "native_decode_tps": 21.59,
+              "output_tokens": 292,
+              "model_requests": 5
+            }
+          ]
+        }
+      ],
+      "resource_summary": {
+        "samples": 63,
+        "device_vram_peak_bytes": 21987667968,
+        "device_gtt_peak_bytes": 235679744,
+        "linux_mem_available_min_kib": 18250528,
+        "server_swap_pss_peak_kib": 0
+      }
+    },
+    {
+      "mtp_depth": 1,
+      "workloads": [
+        {
+          "name": "64k",
+          "synthetic_prompt_sha256": "2b97bf16fc04c00db52c02ba77b52721f9229931a6db5874f4d275710edef1f6",
+          "rounds": [
+            {
+              "round": 1,
+              "strict_pass": true,
+              "checks": {
+                "input": true,
+                "totals": true,
+                "write": true,
+                "read_input": true,
+                "bash": true,
+                "read_output": true,
+                "successful_tools": true,
+                "archive_recall": true
+              },
+              "first_request_input_tokens": 65197,
+              "first_request_new_tokens": 65197,
+              "first_request_cached_tokens": 0,
+              "first_request_native_prefill_tps": 209.39,
+              "first_request_ttft_ms": 311448.196,
+              "first_successful_write_ms": 313967.302,
+              "task_wall_ms": 321921.048,
+              "native_decode_tps": 29.316,
+              "output_tokens": 265,
+              "model_requests": 5
+            },
+            {
+              "round": 2,
+              "strict_pass": true,
+              "checks": {
+                "input": true,
+                "totals": true,
+                "write": true,
+                "read_input": true,
+                "bash": true,
+                "read_output": true,
+                "successful_tools": true,
+                "archive_recall": true
+              },
+              "first_request_input_tokens": 65197,
+              "first_request_new_tokens": 132,
+              "first_request_cached_tokens": 65065,
+              "first_request_native_prefill_tps": 160.95,
+              "first_request_ttft_ms": 831.382,
+              "first_successful_write_ms": 3170.91,
+              "task_wall_ms": 11619.217,
+              "native_decode_tps": 29.747,
+              "output_tokens": 280,
+              "model_requests": 5
+            }
+          ],
+          "draft_tokens": {
+            "accepted": 264,
+            "generated": 279
+          }
+        }
+      ],
+      "resource_summary": {
+        "samples": 66,
+        "device_vram_peak_bytes": 23377817600,
+        "device_gtt_peak_bytes": 289583104,
+        "linux_mem_available_min_kib": 19073424,
+        "server_swap_pss_peak_kib": 0
+      }
+    }
+  ]
+}

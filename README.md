@@ -46,6 +46,10 @@ For a single machine running a recurring pi-durable task, see the [local duty gu
 
 The [Beelink maintenance pilot](docs/beelink-maintenance-plan.md) specifies the first scheduled tasks, local reporting scope and acceptance checks.
 
+## MTP on the Beelink
+
+The 256K Vulkan trial compared speculation off with Qwen4 MTP depths 1 and 2. Depth 1 reduced the repeated short task from 14.95 s to 11.30 s. The new 32K archive took 152.53 s with depth 1 and 143.57 s with speculation off. All twelve synthetic tasks passed. [Strata comparison and Beelink report](results/2026-12-05-qwen4-mtp-beelink.md) · [Machine-readable measurements](results/2026-12-05-qwen4-mtp-beelink.json)
+
 ## Potential applications
 
 A resident local model can draft an operational summary or choose the next step when a small amount of new evidence arrives. In the repeated 674-token file task, the resident profile reached the first successful write in 4.50 seconds and finished in 15.75 seconds. Explicitly prefilling 543 shared tokens took 2.51 seconds and reduced time to the first successful write from 7.55 to 4.96 seconds. The prefill saves interactive wait when it happens before the request. A new near-capacity prompt took about 31 minutes, so queue large cold inputs outside the latency budget for routine alerts. [Measured results](results/2026-12-04-qwen4-256k-beelink.md)

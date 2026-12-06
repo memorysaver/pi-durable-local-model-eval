@@ -2,6 +2,8 @@
 
 A repeatable, two-run smoke test of a local model as an agent using **pi-durable's built-in `read`, `write`, and `bash`** tools. Each run gets a fresh directory and conversation; both run sequentially against the same server process. The first run's prior cache state is recorded as unknown unless explicitly described; the second is only potentially warm, not guaranteed warm.
 
+The [Qwen4 local inference research report](docs/qwen4-local-inference-research.md) connects the Beelink GPU, 256K, warm-up and MTP results to local agent work. It also compares the evidence for Strata, DFlash2, Looped Qwen4 and HiDraft.
+
 ## Run
 
 Install Node.js 24+ and `npm ci`. Start an OpenAI-compatible local inference server with tool calling enabled. Then:
